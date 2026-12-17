@@ -1,0 +1,37 @@
+[
+  {
+    "name": "korea_kpop_top_charts",
+    "description": "Apple Music Korea real-time most-played songs or albums with rank, artist, genre, release date and link",
+    "arguments": []
+  },
+  {
+    "name": "korea_startup_grants_search",
+    "description": "Newest Korean startup and SME grant announcements from K-Startup and 기업마당 with deadline, D-day and official link",
+    "arguments": []
+  },
+  {
+    "name": "korea_realestate_trades",
+    "description": "Reported apartment sale prices for a Korean district and contract month, plus commercial-district shop count and industry mix",
+    "arguments": []
+  },
+  {
+    "name": "korea_tourism_search",
+    "description": "Official English Korean tourism listings: attractions, festivals, culture, shopping, dining and lodging with coordinates",
+    "arguments": []
+  },
+  {
+    "name": "korea_data_bulk_export",
+    "description": "Pro: bulk export of up to 100 rows per domain across chart, grants, real estate and tourism in one report",
+    "arguments": []
+  },
+  {
+    "name": "korea_startup_grants_match",
+    "description": "Pro: eligibility-aware grant matching by target, region and keywords, sorted by closing date",
+    "arguments": []
+  },
+  {
+    "name": "korea_realestate_compare",
+    "description": "Pro: compare apartment sale prices across Korean districts with median, average price per m2 and monthly trend",
+    "arguments": []
+  }
+]
