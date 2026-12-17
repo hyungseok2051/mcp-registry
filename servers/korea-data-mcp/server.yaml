@@ -1,0 +1,24 @@
+name: korea-data-mcp
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: search
+  tags:
+    - korea
+    - open-data
+    - public-data
+    - real-estate
+    - tourism
+    - remote
+about:
+  title: Korea Data
+  description: Korean public data for agents — Apple Music Korea chart, K-Startup and 기업마당 grant announcements, apartment sale prices, and official English tourism listings
+  icon: https://www.google.com/s2/favicons?domain=mcpize.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://korea-data-mcp.mcpize.run
+oauth:
+  - provider: mcpize
+    secret: korea-data-mcp.personal_access_token
+    env: KOREA_DATA_MCP_PERSONAL_ACCESS_TOKEN
